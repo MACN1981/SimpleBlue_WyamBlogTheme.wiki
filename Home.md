@@ -1,1 +1,1 @@
-This is the project wiki. I will add here usage instructions and guides on how to customize the theme.
+This is the project wiki. I will add here instructions on how to usag and customize the theme.
