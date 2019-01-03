@@ -1,1 +1,1 @@
-Welcome to the SimpleBlue_WyamBlogTheme wiki!
+This is the project wiki. I will add here usage instructions and guides on how to customize the theme.
